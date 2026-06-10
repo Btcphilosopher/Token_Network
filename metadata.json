@@ -1,0 +1,6 @@
+{
+  "name": "Host Network",
+  "description": "Sovereign Web 3.0 Decentralized Cloud Hosting Economy & Operating Dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
